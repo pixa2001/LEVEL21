@@ -23,18 +23,13 @@ Die Website in `dist/` wurde aus der zuletzt bereitgestellten Version unverände
 - `dist/impressum.html`: vorbereitete Impressumsseite
 - `dist/assets/`: Logo, Bilder und lokale Schriften inkl. Fontlizenzen
 
-## Cloudflare-Hosting (nach Freigabe)
-Importiere nach der Veröffentlichungsfreigabe das private GitHub-Repository `pixa2001/LEVEL21` in Cloudflare unter **Workers & Pages → Pages → Import an existing Git repository**.
+## GitHub Pages
 
-| Einstellung | Wert |
-| --- | --- |
-| Produktionsbranch | `main` |
-| Framework-Preset | `None` |
-| Stammverzeichnis | Repository-Stamm |
-| Build-Befehl | Leer lassen |
-| Build-Ausgabeverzeichnis | `dist` |
+Der Workflow **LEVEL21 veröffentlichen** stellt `dist/` direkt als statische Website bereit. Vor dem ersten Deployment die in `AGENTS.md` aufgeführten Punkte für den öffentlichen Start klären.
 
-Eine eigene Domain kann nach dem ersten Deployment hinzugefügt werden. Die von Cloudflare vergebenen `pages.dev`-Adressen sind standardmäßig öffentlich erreichbar. Vor dem ersten Deployment die offenen Punkte in `AGENTS.md` klären. Siehe [Build-Konfiguration von Cloudflare Pages](https://developers.cloudflare.com/pages/configuration/build-configuration/) und [Vorschau-Deployments](https://developers.cloudflare.com/pages/configuration/preview-deployments/).
+1. In [Settings → Pages](https://github.com/pixa2001/LEVEL21/settings/pages) unter **Source** die Option **GitHub Actions** wählen. Bei GitHub Free setzt Pages ein öffentliches Repository voraus. Ein privates Repository wird mit GitHub Pro unterstützt.
+2. Unter [Actions](https://github.com/pixa2001/LEVEL21/actions) den Workflow **LEVEL21 veröffentlichen** für `main` manuell starten.
+3. Nach erfolgreichem Deployment steht die öffentliche Adresse in den Pages-Einstellungen und im Workflow-Lauf.
 
 ## Stand und Einschränkungen
 - Kalenderzeiten sind Mustertermine. Kontakt erfolgt über WhatsApp; keine verbindliche Buchung, Datenbank oder Verfügbarkeitssynchronisierung.

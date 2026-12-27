@@ -23,7 +23,7 @@
 2. Erstelle eine Ausgangsversion im privaten GitHub-Repository LEVEL21. Nicht veröffentlichen oder das Repository öffentlich machen, bevor der Auftraggeber zustimmt.
 3. Bewahre den bestehenden Quellcode. Bevor du größere Änderungen durchführst, frage nach dem gewünschten Umfang. Behebe funktionale Fehler und ändere nur das Beauftragte.
 4. Überprüfe nach Änderungen die Desktop-/Mobilansicht, Kalender-Monatswechsel und Sonntagsauswahl, WhatsApp-Link sowie Impressumsnavigation. Keine echten Nachrichten verschicken.
-5. Cloudflare Pages: statischer Build, Ausgabeverzeichnis `dist`, kein Build-Befehl. Die Site braucht aktuell keine Datenbank, Node-Abhängigkeiten oder API-Schlüssel.
+5. GitHub Pages: Verwende `dist` als statisches Ausgabeverzeichnis. Die Site braucht aktuell keinen Build-Befehl, keine Datenbank, keine Node-Abhängigkeiten und keine API-Schlüssel.
 6. Ein späteres Buchungssystem mit Supabase ist optional und muss separat abgestimmt werden. Keine erfundenen Teilnehmerdaten oder unbestätigten Termine.
 
 ## Vor öffentlichem Start
